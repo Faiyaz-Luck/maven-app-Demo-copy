@@ -20,7 +20,7 @@ pipeline {
         
         stage('Create Docker Image') {
             steps {
-                sh 'docker build -t aseem1 .'
+                sh 'docker build -t Alifya8 .'
             }
         }
         
@@ -30,8 +30,8 @@ pipeline {
                     def portStatus = sh(script: 'netstat -tuln | grep ":9000"', returnStatus: true)
                     if (portStatus == 0) {
                         echo "Port 9000 is in use, stopping and removing the existing container"
-                        sh 'docker stop aseem_container'
-                        sh 'docker rm aseem_container'
+                        sh 'docker stop Alifya8_container'
+                        sh 'docker rm Alifya8_container'
                     } else {
                         echo "Port 9000 is available"
                     }
